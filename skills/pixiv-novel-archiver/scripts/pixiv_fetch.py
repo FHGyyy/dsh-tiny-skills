@@ -300,6 +300,8 @@ def main():
     ap.add_argument("--novel", action="store_true",
                     help="把纯数字参数当作单篇作品 ID（默认按系列处理）")
     ap.add_argument("--delay", type=float, default=0.4, help="章节之间的间隔秒数")
+    ap.add_argument("--nomedia", action="store_true",
+                    help="在输出目录放 .nomedia，避免 Android 相册索引封面和插图")
     args = ap.parse_args()
 
     kind, tid = target_of(args.target, args.novel)
@@ -307,6 +309,10 @@ def main():
     img_dir = os.path.join(out_dir, "images")
     os.makedirs(img_dir, exist_ok=True)
     os.makedirs(os.path.join(out_dir, "covers"), exist_ok=True)
+    if args.nomedia:
+        for d in (out_dir, img_dir, os.path.join(out_dir, "covers")):
+            with open(os.path.join(d, ".nomedia"), "w"):
+                pass
     cache, missing = {}, []
 
     if kind == "novel":
