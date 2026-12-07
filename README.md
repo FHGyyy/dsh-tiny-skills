@@ -62,7 +62,7 @@ EPUB 里系列封面作扉页，每话扉页放该话封面；同一张封面在
 ## 安装
 
 ```bash
-git clone git@github.com:1191A/dsh-tiny-skills.git
+git clone git@github.com:FHGyyy/dsh-tiny-skills.git
 cd dsh-tiny-skills
 cp -r skills/* ~/.dsh/skills/          # DSH
 # 或 cp -r skills/* ~/.claude/skills/  # Claude Code

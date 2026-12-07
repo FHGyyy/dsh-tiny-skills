@@ -24,8 +24,8 @@ $ python3 scripts/pixiv_build.py out --zip
 ## 用法
 
 ```bash
-git clone git@github.com:1191A/pixiv-novel-archiver.git
-cd pixiv-novel-archiver
+git clone git@github.com:FHGyyy/dsh-tiny-skills.git
+cd dsh-tiny-skills/skills/pixiv-novel-archiver
 
 # 1. 抓数据（系列 ID 或整条链接都行）
 python3 scripts/pixiv_fetch.py 1280985 -o out
@@ -67,7 +67,8 @@ python3 scripts/pixiv_build.py out --no-md --no-html
 本仓库同时是一个 [Claude Skill](https://docs.claude.com/en/docs/claude-code/skills)：`SKILL.md` 描述什么时候该用它、接口怎么调、哪些坑要绕开。放进你的技能目录即可：
 
 ```bash
-git clone git@github.com:1191A/pixiv-novel-archiver.git ~/.dsh/skills/pixiv-novel-archiver
+git clone git@github.com:FHGyyy/dsh-tiny-skills.git
+cp -r dsh-tiny-skills/skills/pixiv-novel-archiver ~/.dsh/skills/
 ```
 
 （Claude Code 用户放到 `~/.claude/skills/`，其它 agent 框架同理。）

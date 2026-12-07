@@ -62,7 +62,7 @@ In the EPUB the series cover becomes the frontispiece, each chapter gets its own
 ## Install
 
 ```bash
-git clone git@github.com:1191A/dsh-tiny-skills.git
+git clone git@github.com:FHGyyy/dsh-tiny-skills.git
 cd dsh-tiny-skills
 cp -r skills/* ~/.dsh/skills/          # DSH
 # or cp -r skills/* ~/.claude/skills/  # Claude Code
